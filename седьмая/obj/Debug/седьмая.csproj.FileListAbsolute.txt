@@ -1,0 +1,13 @@
+C:\Users\Дария\ркис\седьмая\седьмая\bin\Debug\седьмая.exe.config
+C:\Users\Дария\ркис\седьмая\седьмая\bin\Debug\седьмая.exe
+C:\Users\Дария\ркис\седьмая\седьмая\bin\Debug\седьмая.pdb
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.csproj.AssemblyReference.cache
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.Form1.resources
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.Properties.Resources.resources
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.csproj.GenerateResource.cache
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.csproj.CoreCompileInputs.cache
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.exe
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.pdb
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.FormOneDimensionalArray.resources
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.FormTwoDimensionalArray.resources
+C:\Users\Дария\ркис\седьмая\седьмая\obj\Debug\седьмая.FormMatrixMultiplication.resources
